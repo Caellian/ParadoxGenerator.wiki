@@ -1,0 +1,1 @@
+Copyright Ⓒ 2017, Tin Švagelj (Caellian) <tin.svagelj.email@gmail.com>, All rights reserved.
